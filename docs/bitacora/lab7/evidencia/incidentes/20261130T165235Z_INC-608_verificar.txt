@@ -1,0 +1,10 @@
+== EVIDENCIA alumno=E004 hora=2026-11-30T16:52:35Z origen=t6/INC-608_verificar
+== EVIDENCIA contenedor=7da73e8a4291 dbid=1509902213 arranque=2026-11-30T15:29:52 scn=10332900
+== INC-608 · verificar · alumno E004 · semilla 4
+
+Session altered.
+
+OK    Incidente INC-608 roto para E004 (semilla 4) el 2026-11-30 16:51 · informe por estado = D
+OK    Estimación para estado = 'D': 28007 filas (reales 28007)
+OK    ESTADO tiene histograma: FREQUENCY
+OK    La próxima recogida conservará el histograma: METHOD_OPT = FOR ALL COLUMNS SIZE 1 FOR COLUMNS ESTADO SIZE 254
