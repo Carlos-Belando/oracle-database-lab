@@ -1,0 +1,13 @@
+== EVIDENCIA alumno=E004 hora=2026-11-30T16:51:17Z origen=t6/C18_entender
+== EVIDENCIA contenedor=7da73e8a4291 dbid=1509902213 arranque=2026-11-30T15:29:52 scn=10330891
+
+SYS@FREE> ALTER SESSION SET CONTAINER = FREEPDB1;
+
+Session altered.
+
+SYS@FREE> SET ECHO OFF
+
+no rows selected
+
+-- Lectura: el mismo SQL_ID con otro PLAN_HASH_VALUE y varias veces más lecturas por ejecución. Nadie ha tocado
+-- el código: ha cambiado el entorno del optimizador (las estadísticas). Es el síntoma de una regresión de plan.
