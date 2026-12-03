@@ -1,0 +1,19 @@
+== EVIDENCIA alumno=E004 hora=2026-12-03T20:55:52Z origen=t8/C04_entender
+== EVIDENCIA contenedor=7da73e8a4291 dbid=1509902213 arranque=2026-12-03T20:43:22 scn=14364166
+
+==================== C04 · entender · tres ingresos de 100 a la vez ====================
+  1.1  I1  | SQL> EXEC DBMS_APPLICATION_INFO.SET_MODULE('L8-C04', 'ingreso 1')
+  1.1  I1  | PL/SQL procedure successfully completed.
+  1.1  I1  | SQL> EXEC l8_ingresar(400, 100)
+  2.2  I1  | PL/SQL procedure successfully completed.
+  2.5  I2  | 20:55:50 E004 _USER'@'_CONNECT_IDENTIFIER> Disconnected from Oracle AI Database 26ai Free Release 23.26.3.0.0 - Develop, Learn, and Run for Free
+  2.7  I3  | SQL> EXEC DBMS_APPLICATION_INFO.SET_MODULE('L8-C04', 'ingreso 3')
+  2.7  I3  | PL/SQL procedure successfully completed.
+  2.7  I3  | SQL> EXEC l8_ingresar(400, 100)
+  3.7  I3  | PL/SQL procedure successfully completed.
+  4.1  APP | SQL> SELECT id_cuenta, saldo, 1300 AS saldo_esperado FROM cuenta WHERE id_cuenta = 400;
+  4.1  APP |  ID_CUENTA      SALDO SALDO_ESPERADO
+  4.1  APP | ---------- ---------- --------------
+  4.1  APP |        400       1200           1300
+  4.1  APP | 1 row selected.
+  4.1       -- Ningún error, ninguna espera... y faltan ingresos: es una ACTUALIZACIÓN PERDIDA (lost update)
