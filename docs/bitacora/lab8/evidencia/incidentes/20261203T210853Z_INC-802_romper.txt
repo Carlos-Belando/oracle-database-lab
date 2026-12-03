@@ -1,0 +1,4 @@
+== EVIDENCIA alumno=E004 hora=2026-12-03T21:08:53Z origen=t8/INC-802_romper
+== EVIDENCIA contenedor=7da73e8a4291 dbid=1509902213 arranque=2026-12-03T21:03:41 scn=15370304
+== INC-802 · romper · alumno E004 · semilla 4
+Roto: el lote nocturno (U8.TRANSFERIR_LOTE) ha fallado con las cuentas 2008 y 2009. Mira el alert log.

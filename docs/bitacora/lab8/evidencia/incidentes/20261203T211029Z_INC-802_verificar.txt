@@ -1,0 +1,7 @@
+== EVIDENCIA alumno=E004 hora=2026-12-03T21:10:29Z origen=t8/INC-802_verificar
+== EVIDENCIA contenedor=7da73e8a4291 dbid=1509902213 arranque=2026-12-03T21:03:41 scn=15370708
+== INC-802 · verificar · alumno E004 · semilla 4
+OK    Incidente INC-802 roto para E004 (semilla 4) el 2026-12-03 21:08 · cuentas 2008 y 2009
+OK    ORA-00060 al repetir las dos transferencias cruzadas (0)
+OK    otros errores en el lote (0)
+OK    saldo de la cuenta 2008 (1000 - 10 + 20) (1010)
