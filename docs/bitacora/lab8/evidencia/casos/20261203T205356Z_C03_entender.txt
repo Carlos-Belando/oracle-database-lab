@@ -1,0 +1,17 @@
+== EVIDENCIA alumno=E004 hora=2026-12-03T20:53:57Z origen=t8/C03_entender
+== EVIDENCIA contenedor=7da73e8a4291 dbid=1509902213 arranque=2026-12-03T20:43:22 scn=14360616
+
+==================== C03 · entender · la baja no termina, y la cuenta no tiene ningún movimiento ====================
+  1.9  APP | SQL> SELECT COUNT(*) AS movimientos_10003 FROM movimiento WHERE id_cuenta = 10003;
+  4.6  APP | MOVIMIENTOS_10003
+  4.6  APP | -----------------
+  4.7  APP |                 0
+  4.7  APP | 1 row selected.
+  4.7  APP | SQL> SELECT action, status, event, seconds_in_wait AS seg FROM v$session WHERE module = 'L8-C03' ORDER BY action;
+  4.8  APP | ACTION           STATUS    EVENT                                   SEG
+  5.0  APP | ---------------- --------- -------------------------------- ----------
+  5.1  APP | bajas            ACTIVE    enq: TX - row lock contention            10
+  5.1  APP | cafeteria        INACTIVE  SQL*Net message from client              11
+  5.1  APP | 2 rows selected.
+  5.2       -- El DELETE de una cuenta SIN hijos espera a un INSERT de OTRA cuenta (la 55): no comparten ninguna fila
+  5.3       -- Siguiente fase: caso8 C03 diagnosticar

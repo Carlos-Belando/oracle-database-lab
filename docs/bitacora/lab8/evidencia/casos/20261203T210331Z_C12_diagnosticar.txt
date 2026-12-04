@@ -1,0 +1,9 @@
+== EVIDENCIA alumno=E004  origen=t8/C12_diagnosticar
+== EVIDENCIA 
+
+==================== C12 · diagnosticar · las últimas líneas del alert log ====================
+  0.7  DBA | Shutting down instance: further logons disabled
+  0.7  DBA | Shutting down Oracle instance (abort) (OS id: 4126).
+  0.7  DBA | USER (ospid: 4126): terminating the instance
+  0.7  DBA | Instance terminated by USER, PID = 4126
+  0.9  DBA | procesos PMON de la instancia en marcha: 0
